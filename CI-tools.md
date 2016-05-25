@@ -1,0 +1,1 @@
+As a team we have decided to implement Travis CI tool with our project.

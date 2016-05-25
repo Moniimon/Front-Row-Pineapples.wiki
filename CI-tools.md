@@ -1,1 +1,2 @@
 As a team we have decided to implement Travis CI tool with our project.
+Travis was highly recommended as far as review and ranking on github. The setup is fairly straight forward with no local downloads. It supports builds and testing, and it also appears to be reasonably user friendly. And there was plenty of references for help if need it. And this support C# solutions.
